@@ -2,6 +2,14 @@
 
 Below are the changes that have been made to `mate-window-snap`.
 
+## Version 1.0.19
+
+12/23/2026
+
+### Documentation
+
+- Give the KP5 full-area action its own diagram and reorganize the README illustrations.
+
 ## Version 1.0.18
 
 12/23/2026

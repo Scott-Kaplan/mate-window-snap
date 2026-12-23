@@ -6,7 +6,11 @@ window, including dialogs. It uses RandR to discover active monitors and EWMH
 window data to snap against each monitor's usable area. Snapped windows stay
 clear of MATE panels.
 
-![Diagram of quarter positions and the KP4 left half and KP6 right half on one monitor](share/mate-window-snap-overview.svg)
+![Diagram of Super plus KP7, KP9, KP1, and KP3 quarter snaps on one monitor](share/mate-window-snap-overview.svg)
+
+![Diagram of Super plus KP4 left-half and KP6 right-half snaps on one monitor](share/mate-window-snap-halves.svg)
+
+![Diagram of Super plus KP5 filling the usable area below the MATE panel](share/mate-window-snap-full-area.svg)
 
 ![Diagram of Super plus KP6 moving a window from the right half of the left monitor to the left half of the right monitor](share/mate-window-snap-cross-monitor-kp6.svg)
 

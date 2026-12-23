@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="title description">
+  <title id="title">Super plus KP5 fills the usable area</title>
+  <desc id="description">Super plus KP5 expands the focused window to fill the current monitor's usable area below the MATE panel.</desc>
+  <style>
+    text { font-family: "DejaVu Sans", sans-serif; fill: #202c30; }
+    .muted { fill: #637176; }
+  </style>
+  <rect width="1280" height="640" rx="16" fill="#f2f5f2"/>
+  <text x="56" y="66" font-size="44" font-weight="700">Super + KP5</text>
+  <text x="58" y="106" font-size="26" class="muted">Fill the usable area on the current monitor.</text>
+
+  <rect x="90" y="142" width="1100" height="390" rx="10" fill="#263438"/>
+  <rect x="110" y="162" width="1060" height="350" rx="3" fill="#e7eeeb"/>
+  <rect x="110" y="162" width="1060" height="48" fill="#53635f"/>
+  <circle cx="134" cy="186" r="6" fill="#d9e3df"/>
+  <text x="155" y="194" font-size="21" fill="#ffffff">MATE panel</text>
+
+  <rect x="116" y="218" width="1048" height="284" rx="5" fill="#5aa28d"/>
+  <rect x="140" y="240" width="1000" height="34" rx="4" fill="#d9eee5"/>
+  <text x="640" y="380" text-anchor="middle" font-size="38" font-weight="700" fill="#ffffff">FULL USABLE AREA</text>
+  <text x="640" y="424" text-anchor="middle" font-size="26" fill="#ffffff">Super + KP5</text>
+  <text x="640" y="590" text-anchor="middle" font-size="25" class="muted">The focused window fills the area below the MATE panel.</text>
+</svg>
