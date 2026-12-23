@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="480" viewBox="0 0 1280 480" role="img" aria-labelledby="title description">
+  <title id="title">Super plus KP6 moves a window to the right monitor</title>
+  <desc id="description">A dashed window on the right half of the left monitor moves to the left half of the right monitor, keeping its size.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#e36b42"/>
+    </marker>
+    <style>
+      text { font-family: "DejaVu Sans", sans-serif; fill: #202c30; }
+      .muted { fill: #637176; }
+    </style>
+  </defs>
+  <rect width="1280" height="480" rx="16" fill="#f2f5f2"/>
+  <text x="44" y="54" font-size="30" font-weight="700">Super + KP6 crosses to the right monitor.</text>
+  <text x="46" y="82" font-size="16" class="muted">From the right half of the left monitor to the left half of the right monitor.</text>
+
+  <text x="381" y="143" text-anchor="middle" font-size="14" font-weight="700" letter-spacing="1.2">LEFT MONITOR</text>
+  <text x="899" y="143" text-anchor="middle" font-size="14" font-weight="700" letter-spacing="1.2">RIGHT MONITOR</text>
+  <rect x="166" y="154" width="430" height="204" rx="8" fill="#263438"/>
+  <rect x="178" y="166" width="406" height="180" rx="3" fill="#e7eeeb"/>
+  <rect x="178" y="166" width="406" height="24" fill="#53635f"/>
+  <rect x="684" y="154" width="430" height="204" rx="8" fill="#263438"/>
+  <rect x="696" y="166" width="406" height="180" rx="3" fill="#e7eeeb"/>
+  <rect x="696" y="166" width="406" height="24" fill="#53635f"/>
+
+  <rect x="184" y="198" width="196" height="136" rx="4" fill="#d3e5de" stroke="#7ea99a" stroke-width="2"/>
+  <rect x="382" y="198" width="196" height="136" rx="4" fill="#c5ddd4" stroke="#7ea99a" stroke-width="2"/>
+  <rect x="702" y="198" width="196" height="136" rx="4" fill="#d3e5de" stroke="#7ea99a" stroke-width="2"/>
+  <rect x="900" y="198" width="196" height="136" rx="4" fill="#c5ddd4" stroke="#7ea99a" stroke-width="2"/>
+
+  <rect x="395" y="213" width="170" height="106" rx="4" fill="#ffffff" stroke="#e36b42" stroke-width="3" stroke-dasharray="8 5"/>
+  <text x="480" y="270" text-anchor="middle" font-size="14" font-weight="700" fill="#9b4328">START</text>
+  <rect x="715" y="213" width="170" height="106" rx="4" fill="#5aa28d"/>
+  <rect x="728" y="225" width="144" height="12" rx="2" fill="#d9eee5"/>
+  <text x="800" y="275" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">WINDOW</text>
+  <path d="M568 266 C604 246 668 246 710 266" fill="none" stroke="#e36b42" stroke-width="4" marker-end="url(#arrow)"/>
+
+  <rect x="327" y="388" width="18" height="18" rx="2" fill="#ffffff" stroke="#e36b42" stroke-width="2" stroke-dasharray="5 3"/>
+  <text x="355" y="402" font-size="14" class="muted">Starting position</text>
+  <rect x="570" y="388" width="18" height="18" rx="2" fill="#5aa28d"/>
+  <text x="598" y="402" font-size="14" class="muted">Snapped position</text>
+  <text x="640" y="446" text-anchor="middle" font-size="14" class="muted">The window keeps its size as it crosses to the right monitor.</text>
+</svg>

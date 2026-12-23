@@ -2,6 +2,14 @@
 
 Below are the changes that have been made to `mate-window-snap`.
 
+## Version 1.0.18
+
+12/23/2026
+
+### Documentation
+
+- Add a diagram of snap positions and cross-monitor movement to the README.
+
 ## Version 1.0.17
 
 11/12/2026

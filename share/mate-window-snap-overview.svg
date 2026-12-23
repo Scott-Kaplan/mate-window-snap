@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="620" viewBox="0 0 1280 620" role="img" aria-labelledby="title description">
+  <title id="title">MATE Window Snap keyboard layouts</title>
+  <desc id="description">Quarter snap positions and Super plus KP5 full-area snapping on one monitor, with Super plus KP4 and KP6 half-screen layouts on another monitor.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#e36b42"/>
+    </marker>
+    <style>
+      text { font-family: "DejaVu Sans", sans-serif; fill: #202c30; }
+      .muted { fill: #637176; }
+      .key { font-size: 15px; font-weight: 700; fill: #174b48; }
+      .small { font-size: 14px; }
+      .label { font-size: 16px; font-weight: 700; }
+    </style>
+  </defs>
+  <rect width="1280" height="620" rx="16" fill="#f2f5f2"/>
+  <text x="44" y="58" font-size="30" font-weight="700">Put the focused window where you need it.</text>
+  <text x="46" y="86" font-size="16" class="muted">Keyboard snapping for the usable area of your MATE desktop.</text>
+
+  <rect x="32" y="112" width="598" height="468" rx="10" fill="#ffffff" stroke="#d4ddda" stroke-width="2"/>
+  <text x="56" y="148" font-size="14" font-weight="700" letter-spacing="1.2">ONE MONITOR</text>
+  <rect x="59" y="168" width="544" height="303" rx="8" fill="#263438"/>
+  <rect x="72" y="181" width="518" height="277" rx="3" fill="#e7eeeb"/>
+  <rect x="72" y="181" width="518" height="27" fill="#53635f"/>
+  <circle cx="87" cy="194" r="4" fill="#d9e3df"/>
+  <text x="99" y="199" font-size="12" fill="#ffffff">MATE panel</text>
+  <g fill="#d3e5de" stroke="#7ea99a" stroke-width="2">
+    <rect x="74" y="210" width="256" height="122" rx="3"/>
+    <rect x="332" y="210" width="256" height="122" rx="3"/>
+    <rect x="74" y="334" width="256" height="122" rx="3"/>
+    <rect x="332" y="334" width="256" height="122" rx="3"/>
+  </g>
+  <g class="key" text-anchor="middle">
+    <text x="202" y="277">Super + KP7</text>
+    <text x="460" y="277">Super + KP9</text>
+    <text x="202" y="401">Super + KP1</text>
+    <text x="460" y="401">Super + KP3</text>
+  </g>
+  <rect x="227" y="480" width="202" height="38" rx="6" fill="#e8f2ed"/>
+  <text x="328" y="504" text-anchor="middle" class="key">Super + KP5  Full area</text>
+  <text x="62" y="540" font-size="14" class="muted">KP = numeric keypad (NumLock on).</text>
+  <text x="62" y="562" font-size="14" class="muted">Quarter snaps fit below the panel, in the usable area.</text>
+
+  <rect x="650" y="112" width="598" height="468" rx="10" fill="#ffffff" stroke="#d4ddda" stroke-width="2"/>
+  <text x="674" y="148" font-size="14" font-weight="700" letter-spacing="1.2">ONE MONITOR: HALF SNAPS</text>
+  <rect x="674" y="188" width="550" height="222" rx="7" fill="#263438"/>
+  <rect x="686" y="200" width="526" height="198" rx="3" fill="#e7eeeb"/>
+  <rect x="686" y="200" width="526" height="23" fill="#53635f"/>
+  <rect x="692" y="230" width="255" height="161" rx="4" fill="#d3e5de" stroke="#7ea99a" stroke-width="2"/>
+  <rect x="949" y="230" width="255" height="161" rx="4" fill="#c5ddd4" stroke="#7ea99a" stroke-width="2"/>
+  <text x="819" y="300" text-anchor="middle" font-size="15" font-weight="700" fill="#174b48">Super + KP4</text>
+  <text x="819" y="324" text-anchor="middle" font-size="14" class="muted">Left half</text>
+  <text x="1076" y="300" text-anchor="middle" font-size="15" font-weight="700" fill="#174b48">Super + KP6</text>
+  <text x="1076" y="324" text-anchor="middle" font-size="14" class="muted">Right half</text>
+  <text x="949" y="448" text-anchor="middle" font-size="14" class="muted">Each shortcut places the focused window on its half.</text>
+</svg>

@@ -6,6 +6,10 @@ window, including dialogs. It uses RandR to discover active monitors and EWMH
 window data to snap against each monitor's usable area. Snapped windows stay
 clear of MATE panels.
 
+![Diagram of quarter positions and the KP4 left half and KP6 right half on one monitor](share/mate-window-snap-overview.svg)
+
+![Diagram of Super plus KP6 moving a window from the right half of the left monitor to the left half of the right monitor](share/mate-window-snap-cross-monitor-kp6.svg)
+
 Contributions are welcome within the project's Ubuntu MATE/X11 scope. Please
 read [CONTRIBUTING.md](CONTRIBUTING.md) before opening an issue or pull request.
 
