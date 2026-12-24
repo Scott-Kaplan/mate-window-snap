@@ -7,6 +7,7 @@
   </style>
   <rect width="1280" height="840" rx="16" fill="#f2f5f2"/>
   <text x="56" y="66" font-size="44" font-weight="700">Quarter-screen snaps</text>
+  <g transform="translate(-96 -63) scale(1.15)">
   <rect x="160" y="145" width="960" height="558" rx="10" fill="#263438"/>
   <rect x="180" y="165" width="920" height="518" rx="3" fill="#e7eeeb"/>
   <rect x="180" y="165" width="920" height="36" fill="#53635f"/>
@@ -24,6 +25,7 @@
     <text x="868" y="334">Super + KP9</text>
     <text x="412" y="576">Super + KP1</text>
     <text x="868" y="576">Super + KP3</text>
+  </g>
   </g>
 
   <text x="58" y="786" font-size="25" class="muted">KP = numeric keypad (NumLock on)</text>
