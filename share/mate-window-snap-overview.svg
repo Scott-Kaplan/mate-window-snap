@@ -1,13 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="840" viewBox="0 0 1280 840" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="900" viewBox="0 0 1280 900" role="img" aria-labelledby="title description">
   <title id="title">Quarter snap positions</title>
   <desc id="description">Super plus KP7, KP9, KP1, and KP3 place the focused window in the matching corner of one monitor.</desc>
   <style>
     text { font-family: "DejaVu Sans", sans-serif; fill: #202c30; }
     .muted { fill: #637176; }
   </style>
-  <rect width="1280" height="840" rx="16" fill="#f2f5f2"/>
+  <rect width="1280" height="900" rx="16" fill="#f2f5f2"/>
   <text x="56" y="66" font-size="44" font-weight="700">Quarter-screen snaps</text>
-  <g transform="translate(-96 -63) scale(1.15)">
+  <g transform="translate(-141 -73) scale(1.22)">
   <rect x="160" y="145" width="960" height="558" rx="10" fill="#263438"/>
   <rect x="180" y="165" width="920" height="518" rx="3" fill="#e7eeeb"/>
   <rect x="180" y="165" width="920" height="36" fill="#53635f"/>
@@ -28,6 +28,6 @@
   </g>
   </g>
 
-  <text x="58" y="786" font-size="25" class="muted">KP = numeric keypad (NumLock on)</text>
-  <text x="58" y="822" font-size="25" class="muted">Quarter snaps fit below the MATE panel.</text>
+  <text x="80" y="824" font-size="25" class="muted">KP = numeric keypad (NumLock on)</text>
+  <text x="80" y="860" font-size="25" class="muted">Quarter snaps fit below the MATE panel.</text>
 </svg>
