@@ -14,14 +14,14 @@
   <text x="220" y="190" font-size="19" fill="#ffffff">MATE panel</text>
 
   <g fill="#d3e5de" stroke="#7ea99a" stroke-width="3">
-    <rect x="186" y="205" width="452" height="236" rx="4"/>
-    <rect x="642" y="205" width="452" height="236" rx="4"/>
-    <rect x="186" y="445" width="452" height="236" rx="4"/>
-    <rect x="642" y="445" width="452" height="236" rx="4"/>
+    <rect x="180" y="201" width="458" height="240" rx="4"/>
+    <rect x="642" y="201" width="458" height="240" rx="4"/>
+    <rect x="180" y="445" width="458" height="236" rx="4"/>
+    <rect x="642" y="445" width="458" height="236" rx="4"/>
   </g>
   <g text-anchor="middle" font-size="36" font-weight="700" fill="#174b48">
-    <text x="412" y="336">Super + KP7</text>
-    <text x="868" y="336">Super + KP9</text>
+    <text x="412" y="334">Super + KP7</text>
+    <text x="868" y="334">Super + KP9</text>
     <text x="412" y="576">Super + KP1</text>
     <text x="868" y="576">Super + KP3</text>
   </g>
