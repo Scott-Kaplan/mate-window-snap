@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="900" viewBox="0 0 1280 900" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="820" viewBox="0 0 1280 820" role="img" aria-labelledby="title description">
   <title id="title">Super plus KP4 and KP6 half-screen layouts</title>
   <desc id="description">Super plus KP4 snaps the focused window to the left half of one monitor. Super plus KP6 snaps it to the right half.</desc>
   <style>
     text { font-family: "DejaVu Sans", sans-serif; fill: #202c30; }
     .muted { fill: #637176; }
   </style>
-  <rect width="1280" height="900" rx="16" fill="#f2f5f2"/>
+  <rect width="1280" height="820" rx="16" fill="#f2f5f2"/>
   <text x="56" y="66" font-size="44" font-weight="700">Half-screen snaps</text>
 
   <rect x="54" y="104" width="1172" height="681" rx="12" fill="#263438"/>
@@ -17,8 +17,6 @@
   <rect x="79" y="172" width="559" height="588" rx="5" fill="#d3e5de" stroke="#7ea99a" stroke-width="3"/>
   <rect x="642" y="172" width="559" height="588" rx="5" fill="#c5ddd4" stroke="#7ea99a" stroke-width="3"/>
   <text x="358" y="452" text-anchor="middle" font-size="44" font-weight="700" fill="#174b48">Super + KP4</text>
-  <text x="358" y="500" text-anchor="middle" font-size="38" class="muted">Left half</text>
   <text x="922" y="452" text-anchor="middle" font-size="44" font-weight="700" fill="#174b48">Super + KP6</text>
-  <text x="922" y="500" text-anchor="middle" font-size="38" class="muted">Right half</text>
 
 </svg>
