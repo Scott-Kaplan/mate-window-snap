@@ -2,6 +2,30 @@
 
 Below are the changes that have been made to `mate-window-snap`.
 
+## Version 1.0.23
+
+12/25/2026
+
+### Documentation
+
+- Extend cross-monitor snap regions to the full half-screen width.
+
+## Version 1.0.22
+
+12/25/2026
+
+### Documentation
+
+- Show the cross-monitor START and FINISH windows filling their complete half-screen snap regions.
+
+## Version 1.0.21
+
+12/25/2026
+
+### Documentation
+
+- Rename the cross-monitor illustration title.
+
 ## Version 1.0.20
 
 12/25/2026
