@@ -15,7 +15,7 @@
   <text x="127" y="159" font-size="23" fill="#ffffff">MATE panel</text>
 
   <rect x="79" y="172" width="559" height="588" rx="5" fill="#d3e5de" stroke="#7ea99a" stroke-width="3"/>
-  <rect x="642" y="172" width="559" height="588" rx="5" fill="#c5ddd4" stroke="#7ea99a" stroke-width="3"/>
+  <rect x="642" y="172" width="559" height="588" rx="5" fill="#d3e5de" stroke="#7ea99a" stroke-width="3"/>
   <text x="358" y="452" text-anchor="middle" font-size="44" font-weight="700" fill="#174b48">Super + KP4</text>
   <text x="922" y="452" text-anchor="middle" font-size="44" font-weight="700" fill="#174b48">Super + KP6</text>
 
