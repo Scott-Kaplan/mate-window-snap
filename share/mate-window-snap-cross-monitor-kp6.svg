@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="620" viewBox="0 0 1280 620" role="img" aria-labelledby="title description">
-  <title id="title">Super plus KP6 moves a window to the right monitor</title>
-  <desc id="description">A dashed window on the right half of the left monitor moves to the left half of the right monitor, keeping its size.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="900" viewBox="0 0 1280 900" role="img" aria-labelledby="title description">
+  <title id="title">Super plus KP6 across monitors</title>
+  <desc id="description">A window moves from the right half of the left monitor to the left half of the right monitor, keeping its size.</desc>
   <defs>
     <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
       <path d="M0 0L10 5L0 10Z" fill="#e36b42"/>
@@ -10,34 +10,41 @@
       .muted { fill: #637176; }
     </style>
   </defs>
-  <rect width="1280" height="620" rx="16" fill="#f2f5f2"/>
-  <text x="56" y="66" font-size="42" font-weight="700">Super + KP6 moves to the right monitor</text>
-  <text x="58" y="106" font-size="26" class="muted">From the right half of the left monitor to the left half of the right.</text>
+  <rect width="1280" height="900" rx="16" fill="#f2f5f2"/>
+  <text x="56" y="66" font-size="44" font-weight="700">Super + KP6 across monitors</text>
 
-  <text x="331" y="155" text-anchor="middle" font-size="24" font-weight="700" letter-spacing="1">LEFT MONITOR</text>
-  <text x="949" y="155" text-anchor="middle" font-size="24" font-weight="700" letter-spacing="1">RIGHT MONITOR</text>
-  <rect x="46" y="168" width="570" height="312" rx="9" fill="#263438"/>
-  <rect x="62" y="184" width="538" height="280" rx="3" fill="#e7eeeb"/>
-  <rect x="62" y="184" width="538" height="46" fill="#53635f"/>
-  <rect x="664" y="168" width="570" height="312" rx="9" fill="#263438"/>
-  <rect x="680" y="184" width="538" height="280" rx="3" fill="#e7eeeb"/>
-  <rect x="680" y="184" width="538" height="46" fill="#53635f"/>
+  <text x="341" y="171" text-anchor="middle" font-size="24" font-weight="700" letter-spacing="1">LEFT MONITOR</text>
+  <text x="939" y="171" text-anchor="middle" font-size="24" font-weight="700" letter-spacing="1">RIGHT MONITOR</text>
+  <rect x="54" y="184" width="574" height="334" rx="12" fill="#263438"/>
+  <rect x="70" y="200" width="542" height="302" rx="4" fill="#e7eeeb"/>
+  <rect x="70" y="200" width="542" height="44" fill="#53635f"/>
+  <circle cx="94" cy="222" r="6" fill="#d9e3df"/>
+  <text x="118" y="231" font-size="23" fill="#ffffff">MATE panel</text>
+  <rect x="652" y="184" width="574" height="334" rx="12" fill="#263438"/>
+  <rect x="668" y="200" width="542" height="302" rx="4" fill="#e7eeeb"/>
+  <rect x="668" y="200" width="542" height="44" fill="#53635f"/>
+  <circle cx="692" cy="222" r="6" fill="#d9e3df"/>
+  <text x="716" y="231" font-size="23" fill="#ffffff">MATE panel</text>
 
-  <rect x="68" y="238" width="263" height="218" rx="4" fill="#d3e5de" stroke="#7ea99a" stroke-width="3"/>
-  <rect x="333" y="238" width="263" height="218" rx="4" fill="#c5ddd4" stroke="#7ea99a" stroke-width="3"/>
-  <rect x="686" y="238" width="263" height="218" rx="4" fill="#d3e5de" stroke="#7ea99a" stroke-width="3"/>
-  <rect x="951" y="238" width="263" height="218" rx="4" fill="#c5ddd4" stroke="#7ea99a" stroke-width="3"/>
+  <g fill="#d3e5de" stroke="#7ea99a" stroke-width="3">
+    <rect x="76" y="244" width="264" height="258" rx="4"/>
+    <rect x="342" y="244" width="264" height="258" rx="4"/>
+    <rect x="674" y="244" width="264" height="258" rx="4"/>
+    <rect x="940" y="244" width="264" height="258" rx="4"/>
+  </g>
 
-  <rect x="366" y="272" width="198" height="150" rx="5" fill="#ffffff" stroke="#e36b42" stroke-width="4" stroke-dasharray="10 7"/>
-  <text x="465" y="354" text-anchor="middle" font-size="26" font-weight="700" fill="#9b4328">START</text>
-  <rect x="716" y="272" width="198" height="150" rx="5" fill="#5aa28d"/>
-  <rect x="732" y="288" width="166" height="18" rx="3" fill="#d9eee5"/>
-  <text x="815" y="360" text-anchor="middle" font-size="26" font-weight="700" fill="#ffffff">WINDOW</text>
-  <path d="M568 347 C606 315 666 315 710 347" fill="none" stroke="#e36b42" stroke-width="6" marker-end="url(#arrow)"/>
+  <rect x="374" y="292" width="200" height="160" rx="5" fill="#ffffff" stroke="#e36b42" stroke-width="4" stroke-dasharray="10 7"/>
+  <text x="474" y="382" text-anchor="middle" font-size="26" font-weight="700" fill="#9b4328">START</text>
+  <rect x="706" y="292" width="200" height="160" rx="5" fill="#5aa28d"/>
+  <rect x="722" y="308" width="168" height="18" rx="3" fill="#d9eee5"/>
+  <text x="806" y="384" text-anchor="middle" font-size="26" font-weight="700" fill="#ffffff">WINDOW</text>
+  <path d="M578 372 C610 344 668 344 702 372" fill="none" stroke="#e36b42" stroke-width="6" marker-end="url(#arrow)"/>
 
-  <rect x="312" y="518" width="26" height="26" rx="3" fill="#ffffff" stroke="#e36b42" stroke-width="3" stroke-dasharray="7 4"/>
-  <text x="352" y="540" font-size="24" class="muted">Starting position</text>
-  <rect x="635" y="518" width="26" height="26" rx="3" fill="#5aa28d"/>
-  <text x="675" y="540" font-size="24" class="muted">Snapped position</text>
-  <text x="640" y="592" text-anchor="middle" font-size="25" class="muted">The window keeps its size as it crosses between monitors.</text>
+  <rect x="360" y="566" width="26" height="26" rx="3" fill="#ffffff" stroke="#e36b42" stroke-width="3" stroke-dasharray="7 4"/>
+  <text x="400" y="588" font-size="24" class="muted">Starting position</text>
+  <rect x="658" y="566" width="26" height="26" rx="3" fill="#5aa28d"/>
+  <text x="698" y="588" font-size="24" class="muted">Snapped position</text>
+  <text x="640" y="674" text-anchor="middle" font-size="25" class="muted">Moves from the right half of the left monitor to the left half of the right.</text>
+  <text x="80" y="824" font-size="25" class="muted">KP = numeric keypad (NumLock on)</text>
+  <text x="80" y="870" font-size="25" class="muted">The window keeps its size as it crosses monitors.</text>
 </svg>
