@@ -1,25 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="560" viewBox="0 0 1280 560" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="900" viewBox="0 0 1280 900" role="img" aria-labelledby="title description">
   <title id="title">Super plus KP4 and KP6 half-screen layouts</title>
   <desc id="description">Super plus KP4 snaps the focused window to the left half of one monitor. Super plus KP6 snaps it to the right half.</desc>
   <style>
     text { font-family: "DejaVu Sans", sans-serif; fill: #202c30; }
     .muted { fill: #637176; }
   </style>
-  <rect width="1280" height="560" rx="16" fill="#f2f5f2"/>
+  <rect width="1280" height="900" rx="16" fill="#f2f5f2"/>
   <text x="56" y="66" font-size="44" font-weight="700">Half-screen snaps</text>
-  <text x="58" y="106" font-size="26" class="muted">Use Super + KP4 for the left half or Super + KP6 for the right half.</text>
 
-  <rect x="90" y="142" width="1100" height="390" rx="10" fill="#263438"/>
-  <rect x="110" y="162" width="1060" height="350" rx="3" fill="#e7eeeb"/>
-  <rect x="110" y="162" width="1060" height="48" fill="#53635f"/>
-  <circle cx="134" cy="186" r="6" fill="#d9e3df"/>
-  <text x="155" y="194" font-size="21" fill="#ffffff">MATE panel</text>
+  <rect x="54" y="104" width="1172" height="681" rx="12" fill="#263438"/>
+  <rect x="79" y="128" width="1122" height="632" rx="4" fill="#e7eeeb"/>
+  <rect x="79" y="128" width="1122" height="44" fill="#53635f"/>
+  <circle cx="103" cy="150" r="6" fill="#d9e3df"/>
+  <text x="127" y="159" font-size="23" fill="#ffffff">MATE panel</text>
 
-  <rect x="116" y="218" width="524" height="284" rx="5" fill="#d3e5de" stroke="#7ea99a" stroke-width="3"/>
-  <rect x="642" y="218" width="522" height="284" rx="5" fill="#c5ddd4" stroke="#7ea99a" stroke-width="3"/>
-  <text x="378" y="337" text-anchor="middle" font-size="38" font-weight="700" fill="#174b48">Super + KP4</text>
-  <text x="378" y="382" text-anchor="middle" font-size="32" class="muted">Left half</text>
-  <text x="903" y="337" text-anchor="middle" font-size="38" font-weight="700" fill="#174b48">Super + KP6</text>
-  <text x="903" y="382" text-anchor="middle" font-size="32" class="muted">Right half</text>
+  <rect x="79" y="172" width="559" height="588" rx="5" fill="#d3e5de" stroke="#7ea99a" stroke-width="3"/>
+  <rect x="642" y="172" width="559" height="588" rx="5" fill="#c5ddd4" stroke="#7ea99a" stroke-width="3"/>
+  <text x="358" y="452" text-anchor="middle" font-size="44" font-weight="700" fill="#174b48">Super + KP4</text>
+  <text x="358" y="500" text-anchor="middle" font-size="38" class="muted">Left half</text>
+  <text x="922" y="452" text-anchor="middle" font-size="44" font-weight="700" fill="#174b48">Super + KP6</text>
+  <text x="922" y="500" text-anchor="middle" font-size="38" class="muted">Right half</text>
 
 </svg>
