@@ -4,9 +4,11 @@
   <style>
     text { font-family: "DejaVu Sans", sans-serif; fill: #202c30; }
     .muted { fill: #637176; }
+    .accent { fill: #2f5b9a; }
   </style>
   <rect width="1280" height="760" rx="16" fill="#f2f5f2"/>
   <text x="56" y="66" font-size="44" font-weight="700">Move snap from the left to right monitor</text>
+  <text x="56" y="108" font-size="26" font-weight="700" class="accent">Super + KP6</text>
 
   <text x="341" y="171" text-anchor="middle" font-size="24" font-weight="700" letter-spacing="1">LEFT MONITOR</text>
   <text x="939" y="171" text-anchor="middle" font-size="24" font-weight="700" letter-spacing="1">RIGHT MONITOR</text>
@@ -32,8 +34,8 @@
   <text x="477" y="382" text-anchor="middle" font-size="26" font-weight="700" fill="#9b4328">START</text>
   <rect x="668" y="244" width="270" height="258" rx="4" fill="#5aa28d"/>
   <text x="803" y="382" text-anchor="middle" font-size="26" font-weight="700" fill="#ffffff">FINISH</text>
-  <path d="M477 328 C558 304 722 304 803 328" fill="none" stroke="#e36b42" stroke-width="6"/>
-  <path d="M803 328L774 332L780 309Z" fill="#e36b42"/>
+  <path d="M477 328 C558 304 722 304 803 328" fill="none" stroke="#2f5b9a" stroke-width="6"/>
+  <path d="M803 328L774 332L780 309Z" fill="#2f5b9a"/>
 
   <rect x="360" y="566" width="26" height="26" rx="3" fill="#ffffff" stroke="#e36b42" stroke-width="3" stroke-dasharray="7 4"/>
   <text x="400" y="588" font-size="24" class="muted">Start position</text>

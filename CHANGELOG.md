@@ -2,6 +2,46 @@
 
 Below are the changes that have been made to `mate-window-snap`.
 
+## Version 1.0.37
+
+12/27/2026
+
+### Documentation
+
+- Ensure the KP6 title label uses the same navy color as its arrow.
+
+## Version 1.0.36
+
+12/27/2026
+
+### Documentation
+
+- Place the KP6 shortcut label beneath the cross-monitor slide title.
+
+## Version 1.0.35
+
+12/27/2026
+
+### Documentation
+
+- Distinguish the cross-monitor arrow and KP6 label with a navy accent.
+
+## Version 1.0.34
+
+12/27/2026
+
+### Documentation
+
+- Separate the KP6 arrow label from its path.
+
+## Version 1.0.33
+
+12/27/2026
+
+### Documentation
+
+- Label the cross-monitor arrow with Super + KP6 and match its color.
+
 ## Version 1.0.32
 
 12/27/2026
