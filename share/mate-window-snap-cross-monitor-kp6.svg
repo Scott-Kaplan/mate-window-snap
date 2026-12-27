@@ -8,7 +8,7 @@
   </style>
   <rect width="1280" height="900" rx="16" fill="#f2f5f2"/>
   <text x="56" y="66" font-size="44" font-weight="700">Move snap from the left to right monitor</text>
-  <text x="56" y="108" font-size="34" font-weight="700" class="accent">Super + KP6</text>
+  <text x="56" y="124" font-size="34" font-weight="700" class="accent">Super + KP6</text>
 
   <text x="341" y="171" text-anchor="middle" font-size="24" font-weight="700" letter-spacing="1">LEFT MONITOR</text>
   <text x="939" y="171" text-anchor="middle" font-size="24" font-weight="700" letter-spacing="1">RIGHT MONITOR</text>
