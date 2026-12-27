@@ -2,6 +2,78 @@
 
 Below are the changes that have been made to `mate-window-snap`.
 
+## Version 1.0.32
+
+12/27/2026
+
+### Documentation
+
+- Crop excess space below the cross-monitor slide footer.
+
+## Version 1.0.31
+
+12/27/2026
+
+### Documentation
+
+- Remove redundant cross-monitor text and tighten the footer spacing.
+
+## Version 1.0.30
+
+12/27/2026
+
+### Documentation
+
+- Align the explicit cross-monitor arrowhead with the curve.
+
+## Version 1.0.29
+
+12/27/2026
+
+### Documentation
+
+- Draw the cross-monitor arrowhead explicitly for consistent rendering.
+
+## Version 1.0.28
+
+12/27/2026
+
+### Documentation
+
+- Use a renderer-compatible scale for the enlarged cross-monitor arrowhead.
+
+## Version 1.0.27
+
+12/27/2026
+
+### Documentation
+
+- Enlarge the cross-monitor arrowhead and align the Finish legend with its snap region.
+
+## Version 1.0.26
+
+12/27/2026
+
+### Documentation
+
+- Raise the cross-monitor arrow and increase its arrowhead size.
+
+## Version 1.0.25
+
+12/27/2026
+
+### Documentation
+
+- Center the cross-monitor labels and reduce the arrowhead size.
+
+## Version 1.0.24
+
+12/27/2026
+
+### Documentation
+
+- Draw the cross-monitor transition arrow between the centers of the START and FINISH regions.
+
 ## Version 1.0.23
 
 12/25/2026
