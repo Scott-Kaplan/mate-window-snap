@@ -8,7 +8,7 @@
   </style>
   <rect width="1280" height="900" rx="16" fill="#f2f5f2"/>
   <text x="56" y="66" font-size="44" font-weight="700">Move snap from the left to right monitor</text>
-  <text x="56" y="108" font-size="26" font-weight="700" class="accent">Super + KP6</text>
+  <text x="56" y="108" font-size="34" font-weight="700" class="accent">Super + KP6</text>
 
   <text x="341" y="171" text-anchor="middle" font-size="24" font-weight="700" letter-spacing="1">LEFT MONITOR</text>
   <text x="939" y="171" text-anchor="middle" font-size="24" font-weight="700" letter-spacing="1">RIGHT MONITOR</text>
@@ -41,6 +41,6 @@
   <text x="400" y="774" font-size="24" class="muted">Start position</text>
   <rect x="686" y="752" width="26" height="26" rx="3" fill="#5aa28d"/>
   <text x="726" y="774" font-size="24" class="muted">Finish position</text>
-  <text x="80" y="824" font-size="25" class="muted">KP = numeric keypad (NumLock on)</text>
-  <text x="80" y="870" font-size="25" class="muted">The window keeps its size as it crosses monitors.</text>
+  <text x="80" y="840" font-size="25" class="muted">KP = numeric keypad (NumLock on)</text>
+  <text x="80" y="880" font-size="25" class="muted">The window keeps its size as it crosses monitors.</text>
 </svg>

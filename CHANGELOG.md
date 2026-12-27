@@ -2,6 +2,14 @@
 
 Below are the changes that have been made to `mate-window-snap`.
 
+## Version 1.0.42
+
+12/27/2026
+
+### Documentation
+
+- Enlarge the cross-monitor KP6 label and space the footer notes.
+
 ## Version 1.0.41
 
 12/27/2026
