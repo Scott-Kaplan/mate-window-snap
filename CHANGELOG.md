@@ -2,6 +2,14 @@
 
 Below are the changes that have been made to `mate-window-snap`.
 
+## Version 1.0.38
+
+12/27/2026
+
+### Documentation
+
+- Change the KP6 arrow and label to the START accent orange.
+
 ## Version 1.0.37
 
 12/27/2026
