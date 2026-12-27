@@ -2,6 +2,30 @@
 
 Below are the changes that have been made to `mate-window-snap`.
 
+## Version 1.0.41
+
+12/27/2026
+
+### Documentation
+
+- Extend the cross-monitor illustration vertically to fill its canvas.
+
+## Version 1.0.40
+
+12/27/2026
+
+### Documentation
+
+- Remove excess bottom padding from the cross-monitor slide.
+
+## Version 1.0.39
+
+12/27/2026
+
+### Documentation
+
+- Match the cross-monitor slide height and footer layout to the other diagrams.
+
 ## Version 1.0.38
 
 12/27/2026
