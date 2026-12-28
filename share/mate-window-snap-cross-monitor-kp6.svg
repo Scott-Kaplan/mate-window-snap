@@ -10,6 +10,7 @@
   <text x="56" y="66" font-size="44" font-weight="700">Move snap from the left to right monitor</text>
   <text x="56" y="124" font-size="34" font-weight="700" class="accent">Super + KP6</text>
 
+  <g transform="translate(0 12)">
   <text x="341" y="171" text-anchor="middle" font-size="24" font-weight="700" letter-spacing="1">LEFT MONITOR</text>
   <text x="939" y="171" text-anchor="middle" font-size="24" font-weight="700" letter-spacing="1">RIGHT MONITOR</text>
   <rect x="54" y="184" width="574" height="520" rx="12" fill="#263438"/>
@@ -36,6 +37,7 @@
   <text x="803" y="475" text-anchor="middle" font-size="26" font-weight="700" fill="#ffffff">FINISH</text>
   <path d="M477 421 C558 397 722 397 803 421" fill="none" stroke="#e36b42" stroke-width="6"/>
   <path d="M803 421L774 425L780 402Z" fill="#e36b42"/>
+  </g>
 
   <rect x="360" y="752" width="26" height="26" rx="3" fill="#ffffff" stroke="#e36b42" stroke-width="3" stroke-dasharray="7 4"/>
   <text x="400" y="774" font-size="24" class="muted">Start position</text>

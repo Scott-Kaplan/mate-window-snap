@@ -2,6 +2,14 @@
 
 Below are the changes that have been made to `mate-window-snap`.
 
+## Version 1.0.44
+
+12/27/2026
+
+### Documentation
+
+- Add clearance below the KP6 title by shifting the monitor composition down.
+
 ## Version 1.0.43
 
 12/27/2026
