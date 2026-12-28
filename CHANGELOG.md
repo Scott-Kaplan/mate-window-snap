@@ -2,6 +2,14 @@
 
 Below are the changes that have been made to `mate-window-snap`.
 
+## Version 1.0.45
+
+12/27/2026
+
+### Documentation
+
+- Add the reverse-direction KP4 cross-monitor illustration.
+
 ## Version 1.0.44
 
 12/27/2026

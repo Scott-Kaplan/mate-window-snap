@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="900" viewBox="0 0 1280 900" role="img" aria-labelledby="title description">
+  <title id="title">Move snap from the right to the left monitor</title>
+  <desc id="description">A window moves from the left half of the right monitor to the right half of the left monitor, keeping its size.</desc>
+  <style>
+    text { font-family: "DejaVu Sans", sans-serif; fill: #202c30; }
+    .muted { fill: #637176; }
+    .accent { fill: #e36b42; }
+  </style>
+  <rect width="1280" height="900" rx="16" fill="#f2f5f2"/>
+  <text x="56" y="66" font-size="44" font-weight="700">Move snap from the right to the left monitor</text>
+  <text x="56" y="124" font-size="34" font-weight="700" class="accent">Super + KP4</text>
+
+  <g transform="translate(0 12)">
+  <text x="341" y="171" text-anchor="middle" font-size="24" font-weight="700" letter-spacing="1">LEFT MONITOR</text>
+  <text x="939" y="171" text-anchor="middle" font-size="24" font-weight="700" letter-spacing="1">RIGHT MONITOR</text>
+  <rect x="54" y="184" width="574" height="520" rx="12" fill="#263438"/>
+  <rect x="70" y="200" width="542" height="488" rx="4" fill="#e7eeeb"/>
+  <rect x="70" y="200" width="542" height="44" fill="#53635f"/>
+  <circle cx="94" cy="222" r="6" fill="#d9e3df"/>
+  <text x="118" y="231" font-size="23" fill="#ffffff">MATE panel</text>
+  <rect x="652" y="184" width="574" height="520" rx="12" fill="#263438"/>
+  <rect x="668" y="200" width="542" height="488" rx="4" fill="#e7eeeb"/>
+  <rect x="668" y="200" width="542" height="44" fill="#53635f"/>
+  <circle cx="692" cy="222" r="6" fill="#d9e3df"/>
+  <text x="716" y="231" font-size="23" fill="#ffffff">MATE panel</text>
+
+  <g fill="#d3e5de" stroke="#7ea99a" stroke-width="3">
+    <rect x="70" y="244" width="270" height="444" rx="4"/>
+    <rect x="342" y="244" width="270" height="444" rx="4"/>
+    <rect x="668" y="244" width="270" height="444" rx="4"/>
+    <rect x="940" y="244" width="270" height="444" rx="4"/>
+  </g>
+
+  <rect x="342" y="244" width="270" height="444" rx="4" fill="#5aa28d"/>
+  <text x="477" y="475" text-anchor="middle" font-size="26" font-weight="700" fill="#ffffff">FINISH</text>
+  <rect x="668" y="244" width="270" height="444" rx="4" fill="#ffffff" stroke="#e36b42" stroke-width="4" stroke-dasharray="10 7"/>
+  <text x="803" y="475" text-anchor="middle" font-size="26" font-weight="700" fill="#9b4328">START</text>
+  <path d="M803 421 C722 397 558 397 477 421" fill="none" stroke="#e36b42" stroke-width="6"/>
+  <path d="M477 421L502 401L509 424Z" fill="#e36b42"/>
+  </g>
+
+  <rect x="360" y="752" width="26" height="26" rx="3" fill="#5aa28d"/>
+  <text x="400" y="774" font-size="24" class="muted">Finish position</text>
+  <rect x="686" y="752" width="26" height="26" rx="3" fill="#ffffff" stroke="#e36b42" stroke-width="3" stroke-dasharray="7 4"/>
+  <text x="726" y="774" font-size="24" class="muted">Start position</text>
+  <text x="80" y="840" font-size="25" class="muted">KP = numeric keypad (NumLock on)</text>
+  <text x="80" y="880" font-size="25" class="muted">The window keeps its size as it crosses monitors.</text>
+</svg>

@@ -14,6 +14,8 @@ clear of MATE panels.
 
 ![Diagram of Super plus KP6 moving a window from the right half of the left monitor to the left half of the right monitor](share/mate-window-snap-cross-monitor-kp6.svg)
 
+![Diagram of Super plus KP4 moving a window from the left half of the right monitor to the right half of the left monitor](share/mate-window-snap-cross-monitor-kp4.svg)
+
 Contributions are welcome within the project's Ubuntu MATE/X11 scope. Please
 read [CONTRIBUTING.md](CONTRIBUTING.md) before opening an issue or pull request.
 
